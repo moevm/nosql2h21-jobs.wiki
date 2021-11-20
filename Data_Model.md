@@ -95,6 +95,15 @@
 Т.е. для БД представленной на рис. в п. "Графическое представление" выше чистый объем составит:
 3 * Area + Currency + Employer + Schedule + Vacancy_type + 2 * Vacancy + 10 * Edge = 5364 Байт
 
+#### Рост объёма от числа вакансий
+В худшем случае N = #Area = #Currency = #Employer = #Schedule = #Vacancy_type  
+#Area = #edges = 2N  
+На практике с ростом значений N, количество этих объектов будет стремиться к константе  
+  
+Объем информации в худшем случае:  
+V = N * Area + N * Currency + N * Employer + N * Schedule + N * Vacancy_type + N * Vacancy + 2N * Edge  
+Для N = 2 оценка V = 5600  
+  
 
 ### Избыточность модели
 Чистый объем, посчитан в пред. пункте: 5364 байт  =  5.24 kB
@@ -185,6 +194,14 @@ WHERE Vacancy.salary_from >= 50000 AND Vacancy.area = 'Москва';
   
 Т.е. для БД представленной на рис. в п. "Графическое представление" выше чистый объем составит:  
 3 * Area + Employer + Schedule + Vacancy_type + 2 * Vacancy = 4750
+
+#### Рост объёма от числа вакансий
+В худшем случае N = #Area = #Employer = #Schedule = #Vacancy_type  
+#Area = 2N  
+  
+Объем информации в худшем случае:  
+V = 2N * Area + N * Employer + N * Schedule + N * Vacancy_type + N * Vacancy  
+Для N = 2 оценка V = 6304  
 
 
 ### Избыточность модели
