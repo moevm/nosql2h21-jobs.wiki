@@ -227,4 +227,41 @@ V = 2N * Area + N * Employer + N * Schedule + N * Vacancy_type + N * Vacancy
 
 ## Модель данных для  MongoDB
 ### Графическое представление 
-![Alt text](https://github.com/moevm/nosql2h21-jobs/blob/main/neo4j_prj/img/er-diagram-mongo-model.jpg "Графовое представление данных")  
+![Alt text](https://github.com/moevm/nosql2h21-jobs/blob/main/neo4j_prj/img/er-diagram-mongo-model.jpg "Графовое представление данных")
+
+## Оценка объема
+
+#### Объем для одного объекта Area/Country
+* name - string - 255 символов, 255 байт
+V(Area/Country) = 255 байта
+
+#### Объем для одного объекта Vacancy_type
+* name - string - 255 символов, 255 байт
+V(Vacancy_type) = 255 байта
+
+#### Объем для одного объекта Schedule
+* name - string - 255 символов, 255 байт
+V(Schedule) = 255 байта
+
+#### Объем для одного объекта Employer
+* name - string - 255 символов, 255 байт
+V(Employer) = 255 байта
+
+#### Объем для одного объекта Vacancy
+* _id - ObjectId - 12 байт
+* name - string - 255 символов, 255 байт
+* currency - string - 5 символов, 5 байт
+* has_test - boolean - 2 байт
+* salary_from - int - 4 байт
+* salary_to - int - 4 байт
+* published_at - string - 255 символов, 255 байт
+* created_at - string - 255 символов, 255 байт
+* requirement - string - 255 символов, 255 байт
+* responsibility - string - 255 символов, 255 байт
+* Area/Country - Object - V(Area/Country) = 255 байт
+* Vacancy_type - Object - V(Vacancy_type) = 255 байт
+* Schedule - Object - V(Schedule) = 255 байт
+* Employer - Object - V(Employer) = 255 байт
+
+V(Vacancy) = 239 байт
+?
