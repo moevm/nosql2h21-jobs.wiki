@@ -263,5 +263,5 @@ V(Employer) = 255 байта
 * Schedule - Object - V(Schedule) = 255 байт
 * Employer - Object - V(Employer) = 255 байт
 
-V(Vacancy) = 239 байт
+V(Vacancy) =  байт
 ?
