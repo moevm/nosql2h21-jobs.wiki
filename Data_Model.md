@@ -263,5 +263,6 @@ V(Employer) = 255 байта
 * Schedule - Object - V(Schedule) = 255 байт
 * Employer - Object - V(Employer) = 255 байт
 
-V(Vacancy) =  байт
-?
+V(Vacancy) =  2322 байт
+Для N = 2 оценка V = 6304
+V(объём данных в коллекции Vacancy) = 2 * V(объект коллекции Vacancy) = 2 * 2322 байт = 4644 байт
