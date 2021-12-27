@@ -275,7 +275,8 @@ V(объём данных в коллекции Vacancy) = N * V(объект к
 
 ###  Запросы к модели
 Создание вакансии:  
-```db.vacancies.insertOne(
+```
+db.vacancies.insertOne(
 {
    "name":"Финансовый аналитик",
    "has_test":false,
