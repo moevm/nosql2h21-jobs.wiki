@@ -299,6 +299,6 @@ db.vacancies.insertOne(
 )
 ```
 Все вакансии в Москве c зарплатой от 50 тыс.
-```SQL
-SELECT * FROM Vacancy 
-WHERE Vacancy.salary_from >= 50000 AND Vacancy.area = 'Москва';
+```
+db.vacancies.find( { area: "Москва" }, : salary_from: { $gt: 50000 } )
+```
